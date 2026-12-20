@@ -18,7 +18,7 @@ async function get(path) {
 
 async function verify() {
   const pages = [
-    ["/", `https://github.com/Itachi0099/Crypt/tree/${revision}`],
+    ["/", `https://github.com/Zagotmefreakin/Crypt/tree/${revision}`],
     ["/discover", "Discover underground music"],
     ["/taste-map", "Taste Map"],
     ["/vault", "Discovery vault"],

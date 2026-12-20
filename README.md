@@ -4,6 +4,29 @@ Crypt is an underground music research tool. Start with an artist, alias, releas
 or label, follow the relationships in the catalog, inspect their sources, and
 save discoveries to the vault.
 
+**Status: preview.** The latest tag is `v0.2.0`. Account sign-in, a full
+accessibility audit and public-traffic checks are still open. See
+[Open release work](docs/R0_COMPLETION_REPORT.md#open-release-work).
+
+## Three ways in
+
+| | What you see | Data | What you need |
+| --- | --- | --- | --- |
+| **Demo catalog** | Start from **⣾⣽⣻⢿** on the home page and run an excavation | A labelled, fictional catalog seeded into the database | Nothing. Works on the [hosted preview](https://crypt-review.vercel.app) |
+| **Taste Map** | `/taste-map`, a hand-curated trail through real records | Real catalog records, chosen by hand | Nothing |
+| **Live discovery** | `/discover`, searching real catalogs | MusicBrainz, Internet Archive netlabels and Audius. Discogs and SoundCloud direct search need API credentials | Network access. Provider limits apply |
+
+## How Crypt treats evidence
+
+Every relationship in the graph keeps its source. Crypt separates two kinds:
+
+- **Recorded links** exist in a catalog, such as a MusicBrainz URL relationship to a Bandcamp page, or an explicit Discogs link.
+- **Possible matches** are inferred from names, titles or credits, and are labelled that way.
+
+Each claim carries an evidence confidence score. Only claims at or above the
+gate (default 50 of 100, set with `CRYPT_RANKING_CONFIG`) enter the graph and
+rankings. Names are not automatically treated as verified identities.
+
 The [hosted review site](https://crypt-review.vercel.app) is a preview. See the
 [verification report](docs/R0_COMPLETION_REPORT.md) for CI evidence and open
 release checks. The legacy `v0.1.0-preview.1` tag identifies commit `6db3ac8`

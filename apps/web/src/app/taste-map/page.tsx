@@ -44,7 +44,7 @@ export default function TasteMapPage() {
           <p>{netlabelTrail.takeaway}</p>
           <a
             className="studio-link"
-            href="https://github.com/Itachi0099/Crypt/issues/new?template=suggest-source.yml"
+            href="https://github.com/Zagotmefreakin/Crypt/issues/new?template=suggest-source.yml"
           >
             Help improve this trail on GitHub
             <ArrowUpRight size={14} aria-hidden="true" />

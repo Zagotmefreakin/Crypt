@@ -19,7 +19,7 @@ test("opens the no-login Taste Map, then prefills one explicit artist search", a
   await expect(page.getByText(/selected by hand, not results from a live search/)).toBeVisible();
   await expect(page.getByRole("link", { name: "Help improve this trail on GitHub" })).toHaveAttribute(
     "href",
-    "https://github.com/Itachi0099/Crypt/issues/new?template=suggest-source.yml"
+    "https://github.com/Zagotmefreakin/Crypt/issues/new?template=suggest-source.yml"
   );
   await expect(page.getByRole("link", { name: "Open SymphonyGraph" })).toHaveAttribute(
     "href",

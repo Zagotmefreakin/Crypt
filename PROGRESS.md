@@ -4,7 +4,7 @@ This tracker retains the original R0 plan. The live application is a review
 preview. A checked implementation or verification task records evidence of
 work. Formal approval requires its own record.
 
-GitHub Actions [run 48829320292](https://github.com/Itachi0099/Crypt/actions/runs/48829320292)
+GitHub Actions [run 48829320292](https://github.com/Zagotmefreakin/Crypt/actions/runs/48829320292)
 passed lint, typecheck, unit tests, the production build, PostgreSQL 16
 migrations and constraint tests, and Chromium Playwright. No approval record
 was found for the phased stops or release freeze. See the
