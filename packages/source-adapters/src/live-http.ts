@@ -94,6 +94,6 @@ export function quoteSearch(value: string) {
 export function publicUserAgent() {
   return (
     process.env["CRYPT_CATALOG_USER_AGENT"]?.trim() ||
-    "Crypt/0.1 (https://github.com/Itachi0099/Crypt)"
+    "Crypt/0.1 (https://github.com/Zagotmefreakin/Crypt)"
   );
 }

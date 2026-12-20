@@ -270,7 +270,7 @@ export function DiscoveryExplorer({
         </div>
         <a
           className="inline-action flex items-center gap-1 text-sm"
-          href="https://github.com/Itachi0099/Crypt/issues/new?template=suggest-source.yml"
+          href="https://github.com/Zagotmefreakin/Crypt/issues/new?template=suggest-source.yml"
           target="_blank"
           rel="noopener"
         >

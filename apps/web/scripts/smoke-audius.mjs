@@ -14,7 +14,7 @@ try {
   assert.equal(result?.status(), 200, "Could not open production discovery");
   await expect(page.getByRole("link", { name: "Source on GitHub" })).toHaveAttribute(
     "href",
-    `https://github.com/Itachi0099/Crypt/tree/${revision}`,
+    `https://github.com/Zagotmefreakin/Crypt/tree/${revision}`,
     { timeout: 20_000 }
   );
 

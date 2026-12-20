@@ -11,7 +11,7 @@ const title = "Crypt — Underground music discovery";
 const description =
   "Dig for independent artists and releases, follow the evidence, and save what you find.";
 const cover = "/art/after-hours-vinyl.webp";
-const repository = "https://github.com/Itachi0099/Crypt";
+const repository = "https://github.com/Zagotmefreakin/Crypt";
 const revision = process.env.CRYPT_SOURCE_REVISION ?? process.env.VERCEL_GIT_COMMIT_SHA;
 const sourceUrl =
   revision && /^[0-9a-f]{40}$/.test(revision) ? `${repository}/tree/${revision}` : repository;
